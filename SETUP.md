@@ -27,9 +27,9 @@ The site is static. There is no build step, no `npm install`, and no backend.
 
 ### External links already on the site
 
-- LinkedIn: `https://www.linkedin.com/in/pullalacheruvu-venu-gopal-reddy`
-- GitHub: `https://github.com/Unev1432`
-- Resume: `assets/Venugopal-Reddy-Resume.pdf`
+- LinkedIn: ``
+- GitHub: ``
+- Resume: ``
 
 ### Project files
 
@@ -69,7 +69,7 @@ portfolio/
 2. Go to the project folder:
 
 ```powershell
-cd c:\peak_development\portfolio
+cd \portfolio
 ```
 
 3. Start the local server:
@@ -127,10 +127,10 @@ cd c:\peak_development\portfolio
 git init
 git add .
 git status
-git commit -m "Add Venugopal Reddy portfolio site"
+git commit -m "Add "
 ```
 
-3. On GitHub, sign in as `Unev1432`.
+3. On GitHub, sign in as ``.
 4. Create a new public repository named `portfolio`. Leave README, `.gitignore`, and license unchecked, because this folder already has those files.
 5. Connect the local folder to GitHub and push:
 
