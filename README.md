@@ -15,20 +15,11 @@ A colorful animated portfolio for **Venugopal Reddy P**. The hero uses the **top
 
 ## Companies
 
-- Peak Energy — company
-- Netzary Infodynamics — company
-- JSpiders — internship
+add ur companies here
 
 ## Projects
 
-- Peak Pulse — Peak Energy, end to end
-- Open-Meteo Weather — Peak Energy, internal
-- KEPCO Downloader — Peak Energy, internal
-- ZPM Project Management Tool — Netzary Infodynamics, end to end
-- Mandala E-commerce Website — Netzary Infodynamics, end to end
-- BigC Tech E-commerce Platform — Netzary Infodynamics, end to end
-- Al Ansari Brokerage Financial Project — Netzary Infodynamics, full project
-- Fake News Detection — JSpiders internship
+Add ur projects here
 
 ## Photos
 
@@ -46,7 +37,7 @@ A colorful animated portfolio for **Venugopal Reddy P**. The hero uses the **top
 ## How to run
 
 ```bash
-cd c:\peak_development\portfolio
+cd c:portfolio
 py -m http.server 5500
 ```
 
