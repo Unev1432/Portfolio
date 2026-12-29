@@ -45,4 +45,4 @@ Open `http://127.0.0.1:5500`.
 
 ## Setup, clone, Git ignore, and deploy
 
-See [SETUP.md](SETUP.md) for the full stack list, clone steps, `.gitignore` rules, and GitHub Pages / Netlify / Vercel deploy steps.
+See [SETUP.md](SETUP.md) for the full stack list, clone steps, `.gitignore` rules, and GitHub Pages / Render / Netlify / Vercel deploy steps.

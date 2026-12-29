@@ -1,8 +1,12 @@
 # Portfolio setup, clone, and deploy
 
-This file lists what the portfolio uses, how to clone it, what `.gitignore` keeps out of Git, and how to deploy it.
+This file lists what the portfolio uses, how to clone it, what `.gitignore` keeps out of Git, and how to host it on GitHub Pages, Render, Netlify, and Vercel.
 
 The site is static. There is no build step, no `npm install`, and no backend.
+
+Current GitHub repo: [https://github.com/Unev1432/Portfolio](https://github.com/Unev1432/Portfolio)
+
+Default branch: `main`
 
 ## What we used
 
@@ -27,9 +31,9 @@ The site is static. There is no build step, no `npm install`, and no backend.
 
 ### External links already on the site
 
-- LinkedIn: ``
-- GitHub: ``
-- Resume: ``
+- LinkedIn: `https://www.linkedin.com/in/pullalacheruvu-venu-gopal-reddy`
+- GitHub: `https://github.com/Unev1432`
+- Resume: `assets/Venugopal-Reddy-Resume.pdf`
 
 ### Project files
 
@@ -39,6 +43,7 @@ portfolio/
   README.md
   SETUP.md
   .gitignore
+  .nojekyll
   css/style.css
   js/main.js
   assets/
@@ -52,16 +57,18 @@ portfolio/
     photos/photo-01.jpg ... photo-09.jpg
 ```
 
+`.nojekyll` tells GitHub Pages to publish the HTML files as they are.
+
 ### Photos used on the live page
 
 | File | Where it appears |
 | --- | --- |
-| `assets/hero-cutout-hd.jpg` | Preloader and hero |
+| `assets/hero-cutout-hd.jpg` | Top photo logo, preloader, and hero |
 | `assets/hero-hd.jpg` | About |
 | `assets/about-hd.jpg` | Craft |
 | `assets/contact-hd.jpg` | Contact |
 
-`assets/photos/` and `assets/portrait-collage.jpg` are the original source photos. `assets/about-first-hd.jpg` is an unused extra portrait.
+`assets/photos/` and `assets/portrait-collage.jpg` are the original source photos. `assets/about-first-hd.jpg` is an extra portrait.
 
 ## Local run
 
@@ -69,7 +76,7 @@ portfolio/
 2. Go to the project folder:
 
 ```powershell
-cd \portfolio
+cd c:\peak_development\portfolio
 ```
 
 3. Start the local server:
@@ -106,6 +113,7 @@ Keep these files in Git:
 - `README.md`
 - `SETUP.md`
 - `.gitignore`
+- `.nojekyll`
 
 After Git is on, check ignored files with:
 
@@ -115,36 +123,32 @@ git status
 
 Ignored files do not appear in the commit list.
 
-## First Git setup on this computer
+## Current Git state
 
-This folder is not a Git repository yet. Run these commands once, from the project folder.
+This folder is already a Git repository.
 
-1. Install Git from [https://git-scm.com/download/win](https://git-scm.com/download/win) if `git` is missing.
-2. Create the repository:
+- Remote: `https://github.com/Unev1432/Portfolio.git`
+- GitHub default branch: `main`
+- Local branch in this folder: `venu`
+
+Before you host, put the latest files on `main`:
 
 ```powershell
 cd c:\peak_development\portfolio
-git init
-git add .
+git checkout main
+git pull origin main
 git status
-git commit -m "Add "
 ```
 
-3. On GitHub, sign in as ``.
-4. Create a new public repository named `portfolio`. Leave README, `.gitignore`, and license unchecked, because this folder already has those files.
-5. Connect the local folder to GitHub and push:
+If you still have new local changes:
 
 ```powershell
-git branch -M main
-git remote add origin https://github.com/Unev1432/portfolio.git
-git push -u origin main
+git add .
+git commit -m "Update portfolio"
+git push origin main
 ```
 
-If GitHub asks you to sign in, complete the browser login, then run `git push -u origin main` again.
-
 ## Clone process
-
-Use this after the repository exists on GitHub.
 
 1. Open PowerShell.
 2. Go to the folder where you want the copy:
@@ -156,13 +160,13 @@ cd c:\peak_development
 3. Clone:
 
 ```powershell
-git clone https://github.com/Unev1432/portfolio.git
+git clone https://github.com/Unev1432/Portfolio.git
 ```
 
 4. Enter the cloned folder:
 
 ```powershell
-cd portfolio
+cd Portfolio
 ```
 
 5. Run the site:
@@ -176,55 +180,140 @@ py -m http.server 5500
 To get later updates:
 
 ```powershell
-cd c:\peak_development\portfolio
+cd c:\peak_development\Portfolio
 git pull origin main
 ```
 
-## How to deploy
+## Shared host settings
 
-This site deploys as static files. Upload the project root so `index.html` sits at the top of the published folder.
+Use these values on every platform:
 
-### Option 1: GitHub Pages (recommended)
+| Setting | Value |
+| --- | --- |
+| Repository | `Unev1432/Portfolio` |
+| Branch | `main` |
+| Root folder | `/` or leave empty |
+| Build command | leave empty |
+| Publish / output directory | `.` |
+| Start command | none |
 
-1. Push the project to `https://github.com/Unev1432/portfolio` using the Git steps above.
-2. Open the repository on GitHub.
-3. Go to **Settings**.
-4. Open **Pages** in the left menu.
+`index.html` must stay at the top of the published folder.
+
+## 1. GitHub Pages
+
+GitHub Pages is free for this public repo. After it is on, the site URL is:
+
+`https://unev1432.github.io/Portfolio/`
+
+1. Open [https://github.com/Unev1432/Portfolio](https://github.com/Unev1432/Portfolio).
+2. Sign in as `Unev1432`.
+3. Click **Settings**.
+4. In the left menu, click **Pages**.
 5. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-6. Set **Branch** to `main` and folder to `/ (root)`.
-7. Click **Save**.
-8. Wait one to two minutes.
-9. Open `https://unev1432.github.io/portfolio/`.
+6. Set **Branch** to `main`.
+7. Set the folder to `/ (root)`.
+8. Click **Save**.
+9. Wait 1 to 10 minutes.
+10. Refresh the Pages screen and click **Visit site**.
+11. Open `https://unev1432.github.io/Portfolio/`.
 
-After that, every `git push` to `main` updates the live site.
+If the page is blank, open the **Actions** tab and check the Pages workflow.
 
-If the page looks unstyled, hard-refresh with `Ctrl + F5`. The CSS and JS links use cache-bust query strings such as `css/style.css?v=github`.
+After that, every push to `main` updates the live site.
 
-### Option 2: Netlify
+## 2. Render
 
-1. Open [https://app.netlify.com](https://app.netlify.com) and sign in.
-2. Choose **Add new site** → **Deploy manually**.
-3. Drag the `portfolio` folder onto the page.
+Use a **Static Site**. A Web Service is for Django and other server apps.
+
+1. Open [https://dashboard.render.com](https://dashboard.render.com).
+2. Sign up or sign in. GitHub login is fine.
+3. Connect GitHub if Render asks for it. Allow access to `Unev1432/Portfolio`.
+4. Click **New**.
+5. Click **Static Site**.
+6. Select `Unev1432/Portfolio` and click **Connect**.
+7. Fill the form:
+
+| Field | Value |
+| --- | --- |
+| Name | `venu-portfolio` |
+| Branch | `main` |
+| Root Directory | leave empty |
+| Build Command | leave empty |
+| Publish Directory | `.` |
+
+8. If Render tries to install packages, add environment variable `SKIP_INSTALL_DEPS` = `true`.
+9. Click **Create Static Site** or **Deploy Static Site**.
+10. Wait until the status is **Live**.
+11. Open the `onrender.com` URL shown on the site page, for example `https://venu-portfolio.onrender.com`.
+
+After that, every push to `main` redeploys the site.
+
+## 3. Netlify
+
+### Fast path: drag and drop
+
+1. Open [https://app.netlify.com/drop](https://app.netlify.com/drop).
+2. Sign in.
+3. Drag the `c:\peak_development\portfolio` folder onto the page.
 4. Wait for the deploy to finish.
-5. Open the Netlify URL it gives you.
+5. Open the Netlify URL, for example `https://random-name.netlify.app`.
 
-To deploy from GitHub instead:
+Drag and drop does not auto-update from GitHub. Use the GitHub path below for automatic deploys.
 
-1. Choose **Add new site** → **Import an existing project**.
-2. Connect GitHub and pick `Unev1432/portfolio`.
-3. Leave the build command empty.
-4. Set the publish directory to `.`
+### GitHub path: automatic deploys
+
+1. Open [https://app.netlify.com](https://app.netlify.com).
+2. Sign in with GitHub.
+3. Click **Add new project** or **Import an existing project**.
+4. Choose **GitHub**.
+5. Allow Netlify to access `Unev1432/Portfolio`.
+6. Select `Unev1432/Portfolio`.
+7. Set:
+
+| Field | Value |
+| --- | --- |
+| Branch | `main` |
+| Build command | leave empty |
+| Publish directory | `.` |
+
+8. Click **Deploy**.
+9. Wait until the deploy is **Published**.
+10. Open the site URL on the project page.
+
+You can rename the site in **Site configuration** → **Site details**.
+
+## 4. Vercel
+
+1. Open [https://vercel.com/new](https://vercel.com/new).
+2. Sign in with GitHub.
+3. Import `Unev1432/Portfolio`.
+4. Set:
+
+| Field | Value |
+| --- | --- |
+| Framework Preset | Other |
+| Root Directory | `./` |
+| Build Command | leave empty, or turn Override on and leave it blank |
+| Output Directory | `.` |
+| Install Command | leave empty |
+
 5. Click **Deploy**.
+6. Wait until Vercel shows **Congratulations**.
+7. Click **Visit** and open the `vercel.app` URL.
 
-### Option 3: Vercel
+After that, every push to `main` creates a new production deploy.
 
-1. Open [https://vercel.com](https://vercel.com) and sign in with GitHub.
-2. Import `Unev1432/portfolio`.
-3. Leave the framework as **Other**.
-4. Leave the build command empty.
-5. Set the output directory to `.`
-6. Click **Deploy**.
-7. Open the Vercel URL.
+CLI path, if you prefer the terminal:
+
+```powershell
+npm i -g vercel
+cd c:\peak_development\portfolio
+vercel login
+vercel
+vercel --prod
+```
+
+When the CLI asks questions, keep the defaults for a static site and set the output directory to `.`.
 
 ## After deploy
 
@@ -238,14 +327,18 @@ Check these on the live URL:
 6. Resume downloads `assets/Venugopal-Reddy-Resume.pdf`.
 7. The layout still works on a phone-width screen.
 
+If CSS or photos fail to load, hard-refresh with `Ctrl + F5`. Confirm the host is publishing the repo root, with `index.html`, `css/`, `js/`, and `assets/` together.
+
 ## Update the live site later
 
 ```powershell
 cd c:\peak_development\portfolio
+git checkout main
+git pull origin main
 git add .
 git status
 git commit -m "Update portfolio"
 git push origin main
 ```
 
-GitHub Pages, Netlify, and Vercel republish from that push when the GitHub repository is connected.
+GitHub Pages, Render, Netlify, and Vercel republish from that push when they are connected to `main`.
