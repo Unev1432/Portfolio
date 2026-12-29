@@ -557,6 +557,15 @@ button, input, textarea { font: inherit; }
   color: var(--muted);
   display: flex;
   justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+}
+
+.copyright {
+  flex: 1 0 100%;
+  text-align: center;
+  color: var(--gold);
+  letter-spacing: 0.04em;
 }
 
 .modal[hidden] { display: none; }
@@ -636,7 +645,8 @@ button, input, textarea { font: inherit; }
     border-radius: 14px;
   }
   .nav-toggle { display: block; }
-  .footer { flex-direction: column; }
+  .footer { flex-direction: column; align-items: flex-start; }
+  .copyright { text-align: left; }
   .project-card { cursor: pointer; }
 }
 
