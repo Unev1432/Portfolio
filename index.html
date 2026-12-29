@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Venugopal Reddy P — Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Venugopal Reddy P, Python and Django developer in Bengaluru."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css?v=github" />
+  </head>
+  <body class="js-ready">
+    <canvas id="particles" aria-hidden="true"></canvas>
+    <div class="cursor" id="cursor" aria-hidden="true"></div>
+    <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <div class="preloader" id="preloader">
+      <img src="assets/hero-cutout-hd.jpg" alt="" />
+      <p>VENU GOPAL REDDY</p>
+      <span>Python · Django · Full Stack</span>
+    </div>
+
+    <header class="nav" id="nav">
+      <a class="nav-brand" href="#hero">VGR</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="icon-link" href="https://www.linkedin.com/in/pullalacheruvu-venu-gopal-reddy" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8.5h4V23h-4V8.5zM8.5 8.5h3.8v2h.05c.53-1 1.84-2.05 3.79-2.05 4.05 0 4.8 2.67 4.8 6.14V23h-4v-6.6c0-1.57-.03-3.6-2.19-3.6-2.2 0-2.53 1.71-2.53 3.48V23h-4V8.5z"/></svg>
+        </a>
+        <a class="icon-link" href="https://github.com/Unev1432" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C6.48 2 2 6.58 2 12.26c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.27 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.34 1.9-1.32 2.74-1.05 2.74-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.04 10.04 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/></svg>
+        </a>
+        <a class="nav-cta" href="assets/Venugopal-Reddy-Resume.pdf" download>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 2h9l5 5v15H6V2zm8 1.5V8h4.5L14 3.5zM8 12h8v1.6H8V12zm0 3.2h8V17H8v-1.8zm0 3.2h5V20H8v-1.6z"/></svg>
+          Resume
+        </a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu"><span></span><span></span></button>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">Bengaluru · Available for work</p>
+          <h1 class="hero-title reveal">
+            I BUILD<br />
+            DJANGO APPS<br />
+            <em>THAT SHIP.</em>
+          </h1>
+          <p class="hero-lead reveal">
+            Venugopal Reddy P — Assistant Django Developer building solar monitoring
+            backends, REST APIs, and Gen AI plus AI-agent workflows.
+          </p>
+          <div class="hero-actions reveal">
+            <a class="btn btn-gold" href="#projects">View projects</a>
+            <a class="btn btn-ghost" href="assets/Venugopal-Reddy-Resume.pdf" download>Resume</a>
+            <a class="btn btn-ghost" href="#contact">Let’s talk</a>
+          </div>
+          <div class="hero-meta reveal">
+            <div><strong>02+</strong><span>Years</span></div>
+            <div><strong>08</strong><span>Projects</span></div>
+            <div><strong>02</strong><span>Companies</span></div>
+          </div>
+        </div>
+        <figure class="hero-portrait reveal" id="heroPortrait">
+          <img src="assets/hero-cutout-hd.jpg" alt="Venugopal Reddy P in a mustard-yellow jacket and cap" />
+        </figure>
+      </section>
+
+      <div class="logo-marquee" aria-hidden="true">
+        <div class="logo-track" id="logoTrack"></div>
+      </div>
+
+      <section class="section about" id="about">
+        <div class="section-head">
+          <p class="eyebrow">About</p>
+          <h2>The developer behind the work</h2>
+        </div>
+        <div class="about-grid">
+          <figure class="about-still">
+            <img src="assets/hero-hd.jpg" alt="Full-length portrait of Venugopal Reddy P in mustard yellow" />
+          </figure>
+          <div class="about-copy about-panel">
+            <p class="lead">
+              I am a Computer Science graduate and Python full-stack developer based in
+              Bengaluru. I build Django systems, clean APIs, and modern products with a
+              dedicated focus on Generative AI and AI agents.
+            </p>
+            <p>
+              I work at Peak Energy and Netzary Infodynamics, and I completed a Python
+              full-stack internship at JSpiders. I delivered Peak Pulse, ZPM, Mandala,
+              and BigC end to end, built the Al Ansari brokerage project, and use
+              prompt engineering, Generative AI, and agentic AI with Cursor in daily work.
+            </p>
+            <ul class="about-tags">
+              <li>Django</li>
+              <li>REST APIs</li>
+              <li>Celery</li>
+              <li>Generative AI</li>
+              <li>AI Agents</li>
+              <li>Cursor</li>
+            </ul>
+            <ul class="about-facts">
+              <li><span>Location</span> Bengaluru, India</li>
+              <li><span>Languages</span> English, Telugu, Hindi</li>
+              <li><span>Education</span> B.Tech CSE, 2020–2024</li>
+              <li><span>Focus</span> Django · Gen AI · AI Agents</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section skills" id="skills">
+        <div class="section-head">
+          <p class="eyebrow">Skills</p>
+          <h2>Languages, AI, and tools</h2>
+        </div>
+        <div class="logo-grid" id="logoGrid"></div>
+        <div class="skill-grid">
+          <article class="skill-card"><p>01</p><h3>Languages</h3><span>Python, SQL, HTML, CSS, JavaScript</span></article>
+          <article class="skill-card"><p>02</p><h3>Frameworks</h3><span>Django, Django Ninja APIs, Celery, Redis, React basics</span></article>
+          <article class="skill-card"><p>03</p><h3>Data & tools</h3><span>MySQL, PostgreSQL, Git, GitHub, Postman, Docker, Linux</span></article>
+          <article class="skill-card"><p>04</p><h3>AI & concepts</h3><span>Prompt engineering, Generative AI, Agentic AI, AI agents, Cursor, REST, RBAC, payments</span></article>
+        </div>
+      </section>
+
+      <section class="section experience" id="experience">
+        <div class="section-head">
+          <p class="eyebrow">Experience</p>
+          <h2>Where I have worked</h2>
+        </div>
+        <ol class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-year">2026 — Present</div>
+            <div class="timeline-body">
+              <h3>Assistant Django Developer</h3>
+              <p class="timeline-org">Peak Energy · peakenergy.asia · Company</p>
+              <ul>
+                <li>Delivered Peak Pulse solar monitoring end to end: Django backend, React UI, and feature work.</li>
+                <li>Built internal Peak Energy tools: Open-Meteo weather integration and the KEPCO downloader.</li>
+                <li>Worked on OEM adapters, Celery data jobs, site onboarding, Site Reports, Git, Docker, and WSL.</li>
+                <li>Used prompt engineering, Generative AI, and agentic AI with Cursor for coding support.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-year">2025 — 2026</div>
+            <div class="timeline-body">
+              <h3>Python & Django Developer</h3>
+              <p class="timeline-org">Netzary Infodynamics · Company</p>
+              <ul>
+                <li>Delivered ZPM, Mandala E-commerce, and BigC Tech end to end with Django, Celery, and Django Ninja APIs.</li>
+                <li>Built the Al Ansari brokerage financial project as a full project.</li>
+                <li>Implemented forms, templates, authentication, role-based access, and payment gateway integration.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-year">2024 — 2025</div>
+            <div class="timeline-body">
+              <h3>Python Full Stack Developer Intern</h3>
+              <p class="timeline-org">JSpiders · Internship</p>
+              <ul>
+                <li>Built CRUD Django applications and full-stack web apps.</li>
+                <li>Worked with Django ORM, HTML, CSS, and JavaScript.</li>
+                <li>Developed a Fake News Detection project using machine learning.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section projects" id="projects">
+        <div class="section-head">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected work</h2>
+          <p class="section-note">Click a project to open the full description.</p>
+        </div>
+        <div class="project-grid">
+          <button class="project-card featured" type="button" data-project="peak-pulse">
+            <span>01 · Peak Energy · End to end</span>
+            <h3>Peak Pulse</h3>
+            <p>Solar fleet monitoring for multi-country sites.</p>
+          </button>
+          <button class="project-card" type="button" data-project="open-meteo">
+            <span>02 · Peak Energy · Internal</span>
+            <h3>Open-Meteo Weather</h3>
+            <p>Internal forecast API for site weather intelligence.</p>
+          </button>
+          <button class="project-card" type="button" data-project="kepco">
+            <span>03 · Peak Energy · Internal</span>
+            <h3>KEPCO Downloader</h3>
+            <p>Internal Peak Energy downloader project.</p>
+          </button>
+          <button class="project-card" type="button" data-project="zpm">
+            <span>04 · Netzary Infodynamics · End to end</span>
+            <h3>ZPM Project Tool</h3>
+            <p>Project and task management with roles and approvals.</p>
+          </button>
+          <button class="project-card" type="button" data-project="mandala">
+            <span>05 · Netzary Infodynamics · End to end</span>
+            <h3>Mandala E-commerce</h3>
+            <p>Shopping platform with cart, orders, and payments.</p>
+          </button>
+          <button class="project-card" type="button" data-project="bigc">
+            <span>06 · Netzary Infodynamics · End to end</span>
+            <h3>BigC Tech Store</h3>
+            <p>E-commerce with inventory, orders, and payments.</p>
+          </button>
+          <button class="project-card" type="button" data-project="al-ansari">
+            <span>07 · Netzary Infodynamics · Full project</span>
+            <h3>Al Ansari Brokerage</h3>
+            <p>Brokerage financial project delivered in full.</p>
+          </button>
+          <button class="project-card" type="button" data-project="fake-news">
+            <span>08 · JSpiders · Internship</span>
+            <h3>Fake News Detection</h3>
+            <p>Machine learning classifier for news text.</p>
+          </button>
+        </div>
+      </section>
+
+      <section class="section about craft" id="craft">
+        <div class="about-grid reverse">
+          <div class="about-copy">
+            <p class="eyebrow">Craft</p>
+            <h2>Django, AI agents, and clean backends</h2>
+            <p>
+              I pair Django APIs and background jobs with Generative AI and AI agents.
+              The same care shows up in the product surface: readable flows, clear
+              states, and a portfolio that feels alive.
+            </p>
+          </div>
+          <figure class="about-still">
+            <img src="assets/about-hd.jpg" alt="Venugopal Reddy P in a mustard suit holding a vinyl record" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section education" id="education">
+        <div class="section-head">
+          <p class="eyebrow">Education</p>
+          <h2>Credits</h2>
+        </div>
+        <div class="edu-grid">
+          <article>
+            <p class="edu-year">2020 — 2024</p>
+            <h3>B.Tech, Computer Science</h3>
+            <p>Audisankara College of Engineering and Technology, Gudur</p>
+          </article>
+          <article>
+            <p class="edu-year">2018 — 2020</p>
+            <h3>Intermediate</h3>
+            <p>Sri Pratibha Jr. College, Andhra Pradesh</p>
+          </article>
+          <article>
+            <p class="edu-year">Certifications</p>
+            <h3>Python & SQL</h3>
+            <p>JSpiders Full Stack · Udemy Python · Great Learning SQL</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="contact-panel">
+          <figure class="contact-still">
+            <img src="assets/contact-hd.jpg" alt="Venugopal Reddy P seated on a stool in a cream sweater" />
+          </figure>
+          <div class="contact-copy">
+            <p class="eyebrow">Contact</p>
+            <h2>Let’s build the next product</h2>
+            <div class="contact-links">
+              <a href="mailto:pullalacheruvuvenu@gmail.com">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 5h20v14H2V5zm2 2v.4l8 5.1 8-5.1V7l-8 5.1L4 7z"/></svg>
+                pullalacheruvuvenu@gmail.com
+              </a>
+              <a href="tel:+916301769913">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 2.5 9 7.1 6.9 8.6c.8 1.8 2.7 3.7 4.5 4.5L13 11l4.6 2.4-.7 3.3c-.2.8-.9 1.3-1.7 1.3C8.8 18 6 15.2 6 8.8c0-.8.5-1.5 1.3-1.7l-.7-4.6z"/></svg>
+                +91 63017 69913
+              </a>
+              <a href="https://www.linkedin.com/in/pullalacheruvu-venu-gopal-reddy" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8.5h4V23h-4V8.5zM8.5 8.5h3.8v2h.05c.53-1 1.84-2.05 3.79-2.05 4.05 0 4.8 2.67 4.8 6.14V23h-4v-6.6c0-1.57-.03-3.6-2.19-3.6-2.2 0-2.53 1.71-2.53 3.48V23h-4V8.5z"/></svg>
+                LinkedIn
+              </a>
+              <a href="https://github.com/Unev1432" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C6.48 2 2 6.58 2 12.26c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.27 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.34 1.9-1.32 2.74-1.05 2.74-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.04 10.04 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/></svg>
+                GitHub
+              </a>
+              <a href="assets/Venugopal-Reddy-Resume.pdf" download>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 2h9l5 5v15H6V2zm8 1.5V8h4.5L14 3.5zM8 12h8v1.6H8V12zm0 3.2h8V17H8v-1.8zm0 3.2h5V20H8v-1.6z"/></svg>
+                Download resume
+              </a>
+            </div>
+            <form class="contact-form" id="contactForm">
+              <label>Name<input type="text" name="name" required placeholder="Your name" /></label>
+              <label>Email<input type="email" name="email" required placeholder="you@studio.com" /></label>
+              <label>Message<textarea name="message" rows="4" required placeholder="Tell me about the project"></textarea></label>
+              <button class="btn btn-gold" type="submit">Send message</button>
+              <p class="form-note" id="formNote" hidden></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Venugopal Reddy P · Bengaluru</p>
+      <p>Python · Django · Gen AI · AI Agents</p>
+    </footer>
+
+    <div class="modal" id="projectModal" hidden>
+      <div class="modal-backdrop" data-close-modal></div>
+      <article class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" type="button" data-close-modal aria-label="Close project">×</button>
+        <p class="eyebrow" id="modalStudio"></p>
+        <h2 id="modalTitle"></h2>
+        <p id="modalSummary"></p>
+        <h3>What I worked on</h3>
+        <ul id="modalPoints"></ul>
+        <ul class="tags" id="modalTags"></ul>
+      </article>
+    </div>
+
+    <script src="js/main.js?v=about-ai"></script>
+  </body>
+</html>
